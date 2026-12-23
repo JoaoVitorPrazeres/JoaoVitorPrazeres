@@ -31,10 +31,10 @@
 
 ## 📊 GitHub Stats
 <div align="center">
-  <img height="180em"
+  <img height="180" alt="Estatísticas do GitHub"
        src="https://github-readme-stats.shion.dev/api?username=JoaoVitorPrazeres&theme=dark"/>
-  <img height="180em"
-       src="https://github-readme-stats.shion.dev/api/top-langs/?username=JoaoVitorPrazeres&layout=compact&theme=dark&cache_seconds" =0/>
+  <img height="180" alt="Linguagens mais usadas"
+       src="https://github-readme-stats.shion.dev/api/top-langs/?username=JoaoVitorPrazeres&layout=compact&theme=dark"/>
 </div>
 
 ### Obrigado por visitar meu perfil! 🚀
